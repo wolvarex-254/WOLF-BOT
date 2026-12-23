@@ -1,38 +1,7 @@
 {
-  "name": "WOLFBOT",
-  "version": "1.1.7",
-  "description": "Professional WhatsApp bot with autosession authentication.",
-  "keywords": [
-    "whatsapp",
-    "bot",
-    "baileys",
-    "silent-wolf",
-    "auto-restart",
-    "prefix",
-    "heartbeat",
-    "monitor",
-    "session-protection"
-  ],
-  "homepage": "https://github.com/wolvarex-254/WOLF-BOT#readme",
+  "author": "WOLVAREX",
   "bugs": {
     "url": "https://github.com/wolvarex-254/WOLF-BOT/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/wolvarex-254/WOLF-BOT.git"
-  },
-  "license": "MIT",
-  "author": "WOLVAREX",
-  "type": "module",
-  "main": "index.js",
-  "directories": {
-    "lib": "lib"
-  },
-  "scripts": {
-    "postinstall": "node -e \"try{require('./scripts/patch-modules.cjs')}catch(e){}\"",
-    "start": "node --no-warnings --expose-gc --max-old-space-size=1024 --max-semi-space-size=64 --experimental-global-webcrypto index.js",
-    "dev": "node --no-warnings index.js",
-    "test": "echo \"No tests specified\" && exit 0"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
@@ -76,23 +45,54 @@
     "sql.js": "^1.14.1",
     "systeminformation": "^5.31.5",
     "wolfbtns": "^1.3.3",
-    "wolfcall": "^0.2.0",
+    "wolfcall": "^0.3.0",
     "wolfsocket": "^1.1.9",
     "ws": "^8.20.0"
   },
-  "optionalDependencies": {
-    "canvas": "^3.0.0",
-    "sharp": "^0.33.5",
-    "formdata-node": "^6.0.3",
-    "qrcode": "^1.5.4",
-    "yt-search": "^2.13.1"
-  },
+  "description": "Professional WhatsApp bot with autosession authentication.",
   "devDependencies": {
     "concurrently": "^8.2.2",
     "nodemon": "^3.1.14",
     "pm2": "^5.4.3"
   },
+  "directories": {
+    "lib": "lib"
+  },
   "engines": {
     "node": "22.x"
-  }
+  },
+  "homepage": "https://github.com/wolvarex-254/WOLF-BOT#readme",
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "silent-wolf",
+    "auto-restart",
+    "prefix",
+    "heartbeat",
+    "monitor",
+    "session-protection"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "name": "WOLFBOT",
+  "optionalDependencies": {
+    "canvas": "^3.0.0",
+    "formdata-node": "^6.0.3",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.33.5",
+    "yt-search": "^2.13.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wolvarex-254/WOLF-BOT.git"
+  },
+  "scripts": {
+    "dev": "node --no-warnings index.js",
+    "postinstall": "node -e \"try{require('./scripts/patch-modules.cjs')}catch(e){}\"",
+    "start": "node --no-warnings --expose-gc --max-old-space-size=1024 --max-semi-space-size=64 --experimental-global-webcrypto index.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "type": "module",
+  "version": "1.1.7"
 }
